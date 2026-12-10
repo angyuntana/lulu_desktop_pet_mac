@@ -1,6 +1,6 @@
 # Lulu Desktop Pet（macOS 适配 + 多只噜噜版）🦫
 
-> 本仓库基于 [north-cell/lulu_DeskTopPet](https://github.com/north-cell/lulu_DeskTopPet) 修改，原项目与全部噜噜素材归原作者所有；素材请确认授权后再二次分发。
+> 本仓库基于 [north-cell/lulu_DeskTopPet](https://github.com/north-cell/lulu_DeskTopPet) 修改，原项目与全部噜噜素材归原作者所有。
 
 ## 相对原版的改动
 
